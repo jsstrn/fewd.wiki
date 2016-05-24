@@ -1,5 +1,5 @@
 - Day 1
-  - Lesson 1
+  - [Lesson 1](https://github.com/jsstrn/fewd/wiki/Lesson-1)
 - Day 2
 - Day 3
 - Day 4
