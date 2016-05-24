@@ -1,4 +1,4 @@
-- [Home](https://github.com/jsstrn/fewd/wiki/)
+- [Welcome](https://github.com/jsstrn/fewd/wiki/)
 - Curriculum
   - Day 1
     - [Lesson 1](https://github.com/jsstrn/fewd/wiki/Lesson-1)
